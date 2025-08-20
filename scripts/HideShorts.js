@@ -1,0 +1,1 @@
+console.log("HideShorts Extension Loaded");

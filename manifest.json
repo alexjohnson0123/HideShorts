@@ -1,0 +1,15 @@
+{
+  "name": "HideShorts",
+  "description": "Hides Youtube Shorts on the YT homepage and recommended feed.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+        "js": ["scripts/HideShorts.js"],
+        "css": ["css/HideShorts.css"],
+        "matches": [
+            "*://*.youtube.com/*"
+        ]
+    }
+  ]
+}
